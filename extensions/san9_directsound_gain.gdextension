@@ -1,0 +1,9 @@
+[configuration]
+entry_symbol = "san9_directsound_gain_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+linux.x86_64 = "res://native/libsan9_directsound_gain.linux.x86_64.so"
+windows.x86_64 = "res://native/san9_directsound_gain.windows.x86_64.dll"
+macos.debug.arm64 = "res://native/libsan9_directsound_gain.macos.arm64.dylib"
+macos.release.arm64 = "res://native/libsan9_directsound_gain.macos.arm64.dylib"

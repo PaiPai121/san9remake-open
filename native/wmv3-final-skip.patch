@@ -1,0 +1,15 @@
+--- a/libavcodec/vc1_block.c
++++ b/libavcodec/vc1_block.c
+@@ -2799,5 +2799,11 @@
+             if (v->fcm == ILACE_FIELD || (v->fcm == PROGRESSIVE && v->mv_type_is_raw) || v->skip_is_raw)
+-                if (get_bits_left(&v->gb) <= 1) {
++                /* SAN9: the final progressive WMV3 macroblock can consist
++                 * solely of its raw skip flag. No motion-type bit follows. */
++                if (get_bits_left(&v->gb) <= 1 &&
++                    !(s->avctx->codec_id == AV_CODEC_ID_WMV3 && v->fcm == PROGRESSIVE &&
++                      v->skip_is_raw && !v->mv_type_is_raw &&
++                      s->mb_x + 1 == s->mb_width && s->mb_y + 1 == s->end_mb_y &&
++                      get_bits_left(&v->gb) == 1 && show_bits(&v->gb, 1))) {
+                     ff_er_add_slice(&s->er, 0, s->start_mb_y, s->mb_x, s->mb_y, ER_MB_ERROR);
+                     return;
+                 }

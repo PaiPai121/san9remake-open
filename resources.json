@@ -1,0 +1,118 @@
+{
+  "assets/original/action-dispatch.json": {
+    "count": 1,
+    "sha256": "a72524f657a17a9e68447b38e0326c8394da586514be30edf79db925ba18c09b"
+  },
+  "assets/original/app_icon.ico": {
+    "count": 1,
+    "sha256": "9f118f8b6d5360a0adfe87f553b124991c379d1080ddc8ac611c275d5232a6c7"
+  },
+  "assets/original/app_icon.manifest.json": {
+    "count": 1,
+    "sha256": "7ef958f3eb4eadb526a08ee7e2c4192b0fadcf16d19f7481559bdcdbc328f952"
+  },
+  "assets/original/app_icon.png": {
+    "count": 1,
+    "sha256": "1873f2fffac11dbcac033228a7163ce68a0bf5f1bd864d32beb3fef4fde6566d"
+  },
+  "assets/original/art": {
+    "count": 58,
+    "sha256": "088d4c3ac0f2f6098fe3691081297139a636bbd69da3cdba50ec4a17f64618e7"
+  },
+  "assets/original/audio": {
+    "count": 4,
+    "sha256": "c72ae6510066d56e63fa63584a5ece2db164b86b402fa0cdd32ad6418a95a6e7"
+  },
+  "assets/original/cursors": {
+    "count": 17,
+    "sha256": "2fdd3da87575dd343eea879948e8d4b0d2a88395bfcc7dcc2484f0d94488d77b"
+  },
+  "assets/original/entities": {
+    "count": 7,
+    "sha256": "8df242d0a805d53994eaefe82c1dc8842c46b828a230f2c8b9378e30c34bd05f"
+  },
+  "assets/original/fonts": {
+    "count": 6,
+    "sha256": "daa5d180d3343eb90a01af3a698b2c39c00b69b2b989fb08377906d20eab88e8"
+  },
+  "assets/original/map": {
+    "count": 5,
+    "sha256": "91e024ee1441ca18426d20bda5440ac77663109c6516b88c1f1efc0eef945471"
+  },
+  "assets/original/movies": {
+    "count": 77,
+    "sha256": "518a77ae42bdf09e166e1413df28e09f19b994c7030c7aa801aee2b721e1950e"
+  },
+  "assets/original/scenarios": {
+    "count": 33,
+    "sha256": "4b05513abbf37fcc6535a1b327829760890fc7409d82dc93aaca33aa4422d374"
+  },
+  "assets/original/unit-geometry-rules.json": {
+    "count": 1,
+    "sha256": "2d2158f98b026779139721d294c50ac4ae022529bd93bb196a38769990cf8689"
+  },
+  "imported/campaigns": {
+    "count": 164,
+    "sha256": "fbff208c6eaa07da9d6fb430ec4e67dcc8c19563c2352ac0ecd8cbee807bf4e7"
+  },
+  "imported/development": {
+    "count": 2713,
+    "sha256": "14087ec75c2446bb56f31f1ca3b4de1d00e2dec0eb99417048c0eee43f74a194"
+  },
+  "imported/ending": {
+    "count": 53,
+    "sha256": "ee6278102e7c394d6fd9cef53c28232a1b2682f015b2dfeb212ddb34c32d1c95"
+  },
+  "imported/field_order": {
+    "count": 45,
+    "sha256": "3deaeddd94024b07fe4d422f123f9521269f8253bc94d5d5043aec28bd8e16bd"
+  },
+  "imported/fonts": {
+    "count": 1,
+    "sha256": "d33e415d0f1518be3617908df87d3a9aa3484e9b5d5cb985e48f7a0c5fd84d7f"
+  },
+  "imported/hud": {
+    "count": 222,
+    "sha256": "4caea46bb39cd918a8f439225a72215656fd4f2465036e5529f2e7d4fbccaac9"
+  },
+  "imported/map": {
+    "count": 386,
+    "sha256": "a792fb197eed6ac1f5371b6d897bc8ee6d4cb0e9dd6528690905f158a2c60142"
+  },
+  "imported/menu": {
+    "count": 224,
+    "sha256": "8cdde161070e6be7685e2b5376956ae8d584231798b0e429fbae67de4537bc94"
+  },
+  "imported/messages": {
+    "count": 1766,
+    "sha256": "02e18978c0e3b55f8ba1e25dbea511b0b163ed7498a7f725ee8c0d35362d5e77"
+  },
+  "imported/number": {
+    "count": 176,
+    "sha256": "536cd32c84004f61d3df351975953bf1371c2ec0bac98979673e533006f9b07a"
+  },
+  "imported/patrol": {
+    "count": 2451,
+    "sha256": "69696e080cdbe6292d2043c4211e79c1404005a7a83df032a526b84d448602e3"
+  },
+  "imported/pk-training": {
+    "count": 12,
+    "sha256": "e76085b8e3f26ae3af7f922ec79df5621a21daa67f080125b5c0b8d63a70773b"
+  },
+  "imported/scenarios": {
+    "count": 108,
+    "sha256": "1af31c98b78a6c6376918a32a21179b14de6ce0f01c7b569a222d77a111ede97"
+  },
+  "imported/sortie": {
+    "count": 818,
+    "sha256": "987df972e78d38940befc61dddecaab12f61e60917c3ead91fc409c088b6297a"
+  },
+  "imported/sprites": {
+    "count": 1493,
+    "sha256": "97dd0acc553543ca797debcc4c5c78435d4d0b0263e152d5c1d7d8aa4edf58b9"
+  },
+  "imported/startup": {
+    "count": 27569,
+    "sha256": "3565acbb579805903347cceea8fdc614c51e5b6d848071e41484124788e22a80"
+  }
+}

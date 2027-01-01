@@ -1,0 +1,17 @@
+[configuration]
+entry_symbol = "san9_movie_video_init"
+compatibility_minimum = "4.7"
+
+[libraries]
+linux.x86_64 = "res://native/libsan9_movie_video.linux.x86_64.so"
+windows.x86_64 = "res://native/san9_movie_video.windows.x86_64.dll"
+macos.debug.arm64 = "res://native/libsan9_movie_video.macos.arm64.dylib"
+macos.release.arm64 = "res://native/libsan9_movie_video.macos.arm64.dylib"
+
+[dependencies]
+macos.arm64 = {
+    "res://native/libavformat.62.dylib": "Contents/Frameworks",
+    "res://native/libavcodec.62.dylib": "Contents/Frameworks",
+    "res://native/libswscale.9.dylib": "Contents/Frameworks",
+    "res://native/libavutil.60.dylib": "Contents/Frameworks"
+}

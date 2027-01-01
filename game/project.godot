@@ -1,0 +1,39 @@
+; Open with Godot 4.7.2. Gameplay does not depend on Windows binaries.
+config_version=5
+
+[application]
+config/name="三国九 · 重铸"
+run/main_scene="res://scenes/startup.tscn"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+
+[audio]
+general/default_playback_type.web=0
+
+[autoload]
+
+DesktopWindow="*res://presentation/desktop_window.gd"
+
+[display]
+window/size/viewport_width=1024
+window/size/viewport_height=768
+window/stretch/mode="canvas_items"
+window/stretch/mode.mobile="viewport"
+window/stretch/mode.web="viewport"
+window/stretch/aspect="keep"
+window/handheld/orientation=6
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.037, 0.063, 0.075, 1)
+textures/default_filters/use_nearest_mipmap_filter=false
+textures/canvas_textures/default_texture_filter=0
+textures/vram_compression/import_etc2_astc=true
+
+[input_devices]
+pointing/emulate_mouse_from_touch=true
+
+[gui]
+theme/default_font_multichannel_signed_distance_field=true
+; The single-threaded Web template leaves MSDF glyph worker groups alive on exit.
+theme/default_font_multichannel_signed_distance_field.web=false
