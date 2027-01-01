@@ -4,7 +4,9 @@
 
 ## 想玩游戏？
 
-请到 [Releases](https://github.com/PaiPai121/san9remake-open/releases) 查看通过测试的安装包。**当前尚无正式发行版**。Android、macOS 和 Windows 是计划发布的平台。GitHub 自动生成的 Source code 压缩包只有源码，不含游戏数据，解压后无法直接游玩。
+前往 [v0.1.0-beta.1 公开测试版](https://github.com/PaiPai121/san9remake-open/releases/tag/v0.1.0-beta.1)，在页面下方的 **Assets** 中选择与你设备对应的安装包。可用平台、安装步骤和测试限制见发布页。
+
+安装包已内置游戏数据，可以离线运行。GitHub 自动生成的 Source code 压缩包只含源码，无法直接游玩。建议测试时使用多个存档，避免覆盖重要进度。
 
 ## 阅读和检查源码
 
